@@ -14,6 +14,7 @@ type Product = {
   description: string;
 };
 
+
 type ProductWithQuantities = Product & {
   quantities?: Record<string, number>; // { size: qty }
 };

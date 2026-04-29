@@ -7,28 +7,22 @@ import { motion, AnimatePresence } from "framer-motion";
 const animals = [
   {
     id: 1,
-    name: "Scar",
+    name: "boba",
     image: "/1.jpg",
     description:
       "He thinks he’s the king of the farm, strutting around like he is wearing an invisible crown. If you give him a bucket, he’ll knock it over, not because he’s hungry, but because chaos is his hobby",
   },
-  {
-    id: 2,
-    name: "Boba",
-    image: "/2.jpg",
-    description:
-"Always hungry, always chewing. If it looks edible (and even if it doesn’t), he’ll give it a try. He’s basically a four legged vacuum with horns and a mischievous twinkle in his eye."
-  },
+  
   {
     id: 3,
-    name: "Rocky",
+    name: "Scar",
     image: "/3.jpg",
     description:
       "He “talks” all day long with grumbles and bleats, like he is telling you the farm’s latest gossip. If the other goats do something silly, Rocky makes sure everyone knows about it."
   },
   {
     id: 4,
-    name: "Pope",
+    name: "Harley",
     image: "/4.jpg",
     description:
       "Pope is the thoughtful one of the herd, carrying himself with a calm and serious air. He often stands back, quietly observing before joining in, as if he’s making sure everything is just right. But beneath that steady nature is a friendly heart—he’s always happy to welcome a pat or walk beside you once he’s decided you’re a friend. Pope may be serious, but he’s the kind of goat that makes the farm feel safe and grounded",
@@ -40,7 +34,7 @@ const animals = [
       "Mars is one of the sweetest souls on the farm. He loves showing you his toys, happily trotting over to share them before nudging in for a gentle pat on the head. He likes to sit by you and walk by your side through the fields. Mars likes to keep a watchful eye on his farm friends, and carries himself like a true gentleman - kind, calm and always looking out for everyone around him.",
   },{
     id: 6,
-    name: "Harley",
+    name: "Pope",
     image: "/6.jpg",
     description:
       "She’s a bundle of energy, always ready to run, play, and make friends with every animal she meets. Her favorite hobby is sneaking bites from your plate, because of her, food is pure joy. When she is not chasing after a ball or racing across the yard, she’s the most lovable cuddle bug, curling up in her bed and drifting into the coziest sleep. With her playful spirit and friendly heart, she fills everyday with laughter and warmth",
